@@ -1,0 +1,369 @@
+
+SECTION 1 — COURSE PLANNING METADATA
+
+
+Course Name: AI Explorers (Applied Artificial Intelligence & Prompt Engineering)
+Grade Band: 8-10
+Age Group: 14-16
+
+Suggested Structure: Course → Modules → LOs
+
+Skill Type: Application-Oriented & Exploratory
+
+Suggested Duration: 12-16 weeks (24-32 hours total)
+- Recommended: 2 hours per week
+- Can be condensed to 8-week intensive format (4 hours/week)
+
+Tone / Approach: Hands-on, Practical, with Real-world Application Focus
+
+Notes (Design Guidelines):
+- Focus on practical experimentation rather than theoretical AI concepts
+- Emphasize ethical AI use and critical thinking about AI outputs
+- Include iterative prompt refinement exercises in every module
+- Use real tools (ChatGPT, Claude, image generators, etc.) in supervised manner
+- Projects should solve authentic problems relevant to teen interests
+- Assessment through portfolio of prompts, outputs, and reflections
+- Encourage creative exploration while teaching systematic approaches
+- Connect to future career possibilities and current industry applications
+- Address AI limitations, biases, and responsible use throughout
+- Balance individual skill-building with collaborative projects
+- Include "AI fails" analysis to develop critical evaluation skills
+
+
+
+SECTION 2 — COURSE DESCRIPTION
+
+
+AI EXPLORERS: APPLIED ARTIFICIAL INTELLIGENCE & PROMPT ENGINEERING
+A Hands-On Journey into the Future of Human-AI Collaboration
+Grade 8-10 | Ages 14-16 | 12-16 Weeks
+
+
+COURSE OVERVIEW
+
+
+Welcome to AI Explorers, where you'll learn to speak the language of artificial
+intelligence! This isn't just another tech course—it's your gateway to becoming
+an AI power user who can harness cutting-edge tools to solve real problems,
+create amazing content, and prepare for a future where AI collaboration is as
+essential as typing or internet searching.
+
+Over 12-16 weeks, you'll progress from AI novice to confident prompt engineer
+through 8 comprehensive modules. Each module combines hands-on experimentation,
+real-world projects, and critical thinking exercises. By the end, you'll have
+a portfolio showcasing your ability to effectively collaborate with AI systems
+across text, images, code, and data analysis.
+
+This course is designed for curious minds ready to explore, experiment, and
+think critically about one of the most transformative technologies of our time.
+
+
+
+COURSE STRUCTURE: 8 MODULES
+
+
+MODULE 1: AI FOUNDATIONS & YOUR FIRST PROMPTS
+Duration: 2 weeks
+
+What is AI really, and how do we talk to it? Start your journey by understanding
+what AI can (and can't) do, exploring different AI tools, and writing your very
+first prompts.
+
+Learning Objectives:
+- Understand basic AI concepts: machine learning, large language models, training
+- Identify different types of AI tools (text, image, code, voice)
+- Write clear, specific prompts and understand prompt structure
+- Recognize AI limitations and hallucinations
+
+Key Topics:
+- How AI learns from data
+- Major AI tools landscape (ChatGPT, Claude, DALL-E, Midjourney, etc.)
+- Anatomy of a good prompt: clarity, context, constraints
+- Ethical considerations and responsible AI use
+- Your digital footprint with AI tools
+
+Activities:
+- AI scavenger hunt: Find AI in everyday apps and services
+- First prompt challenge: Get AI to explain complex topics in different ways
+- "AI or Human?" game: Distinguish AI-generated content from human-created
+- Create your personal AI ethics charter
+
+
+MODULE 2: MASTERING TEXT PROMPTS—FROM BASIC TO BRILLIANT
+Duration: 2 weeks
+
+Level up your prompting game! Learn advanced techniques to get exactly what you
+need from AI text generators, whether it's creative writing, homework help,
+research, or problem-solving.
+
+Learning Objectives:
+- Apply the CRAFT framework (Context, Role, Action, Format, Tone)
+- Use chain-of-thought prompting for complex reasoning
+- Refine prompts iteratively based on outputs
+- Customize AI tone, style, and perspective
+
+Key Topics:
+- Advanced prompt structures and templates
+- Role-playing prompts: Making AI adopt specific personas
+- Few-shot learning: Teaching AI through examples
+- Prompt chaining: Breaking complex tasks into steps
+- Debugging bad prompts: Common mistakes and fixes
+
+Activities:
+- Prompt template library creation
+- "Prompt Olympics": Competitive challenges for best outputs
+- Transform a single topic into 5 different content types
+- Build a study guide using iterative prompting
+- Personal writing assistant project
+
+
+MODULE 3: CREATIVE AI—IMAGES, ART & VISUAL GENERATION
+Duration: 2 weeks
+
+Unleash your inner artist! Discover how to create stunning visuals using AI
+image generators. Learn the art of visual prompting and understand the creative
+possibilities and ethical considerations of AI art.
+
+Learning Objectives:
+- Write effective prompts for image generation tools
+- Understand key parameters: style, composition, lighting, mood
+- Combine artistic concepts and technical specifications
+- Navigate copyright and attribution in AI-generated art
+
+Key Topics:
+- Image generation platforms comparison
+- Visual prompt vocabulary: art styles, camera angles, lighting
+- Negative prompts: Telling AI what NOT to include
+- Iterative refinement of AI images
+- AI art in professional contexts
+- Deepfakes and manipulation awareness
+
+Activities:
+- Create a visual story through AI-generated image sequences
+- Design your own album cover or book illustration
+- "Style transfer" challenge: Same prompt, 10 different artistic styles
+- Ethical debate: AI art and human artists
+- Personal portfolio piece creation
+
+
+MODULE 4: AI AS YOUR RESEARCH & LEARNING PARTNER
+Duration: 1-2 weeks
+
+Transform how you learn and research! Master techniques for using AI as a
+study buddy, research assistant, and knowledge explorer while developing
+critical skills to verify and validate information.
+
+Learning Objectives:
+- Use AI for efficient research and information synthesis
+- Fact-check and verify AI-generated information
+- Create custom study materials and learning aids
+- Develop metacognitive skills through AI collaboration
+
+Key Topics:
+- Research prompts: Summaries, comparisons, explanations
+- Citation and source verification strategies
+- Creating quizzes, flashcards, and study guides
+- Exploring complex topics through Socratic dialogue
+- Recognizing and addressing AI biases
+- Academic integrity and proper AI use disclosure
+
+Activities:
+- Fact-checking challenge: Verify AI claims using multiple sources
+- Build a comprehensive study system for any subject
+- "Explain it to me like..." series (age 5, high schooler, expert)
+- Create an interactive Q&A guide for an upcoming test
+- Research deep-dive project on self-chosen topic
+
+
+MODULE 5: CONVERSATIONAL AI & MULTI-TURN INTERACTIONS
+Duration: 2 weeks
+
+Go beyond single prompts! Learn to have extended, productive conversations with
+AI systems, building context over multiple exchanges to accomplish complex goals.
+
+Learning Objectives:
+- Maintain context across multi-turn conversations
+- Build progressively on previous responses
+- Use conversation memory strategically
+- Debug and redirect unproductive conversation paths
+
+Key Topics:
+- Context management in conversations
+- Conversation architectures: linear, branching, iterative
+- Persona consistency across exchanges
+- When to start fresh vs. continue conversations
+- Collaborative problem-solving with AI
+- Documentation and conversation logging
+
+Activities:
+- 20-questions with AI: Efficient information extraction
+- Collaborative story writing over multiple turns
+- AI interview project: Deep-dive conversation on complex topic
+- "Teach AI about yourself" challenge: Build useful personal context
+- Multi-session project work with conversation threading
+
+
+MODULE 6: AI FOR CODE & LOGIC—NO PROGRAMMING EXPERIENCE NEEDED
+Duration: 2 weeks
+
+Become a code whisperer! Even without programming experience, learn to use AI
+to understand code, create simple programs, automate tasks, and solve logical
+problems.
+
+Learning Objectives:
+- Use AI to explain and annotate existing code
+- Generate simple functional code through clear prompts
+- Debug and improve AI-generated code
+- Apply computational thinking to everyday problems
+- Understand when and how to use code-generation AI responsibly
+
+Key Topics:
+- Prompting for code: Specify inputs, outputs, and logic clearly
+- Reading and understanding code basics (variables, loops, functions)
+- Testing and iterating on AI-generated code
+- Practical applications: calculators, games, automation scripts
+- Pseudocode and logical problem decomposition
+- Ethical considerations in AI-assisted coding
+
+Activities:
+- Create a useful calculator or converter tool
+- Build a simple text-based game
+- Automate a repetitive task you actually face
+- "Code archaeology": Have AI explain complex code snippets
+- Personal productivity tool creation project
+
+
+MODULE 7: DATA ANALYSIS & INSIGHTS WITH AI
+Duration: 1-2 weeks
+
+Turn data into stories! Learn to use AI to analyze information, spot patterns,
+create visualizations, and generate insights from datasets—even without
+statistical expertise.
+
+Learning Objectives:
+- Prepare data questions and analysis prompts
+- Interpret AI-generated analyses and visualizations
+- Identify patterns, trends, and outliers
+- Present data findings clearly and persuasively
+- Recognize limitations and potential misinterpretations
+
+Key Topics:
+- Asking good data questions
+- Types of data analysis: descriptive, comparative, predictive
+- Visualization types and when to use them
+- Statistics basics: averages, distributions, correlations
+- Data privacy and ethical considerations
+- Critical evaluation of data-driven claims
+
+Activities:
+- Analyze a dataset relevant to student interests (sports, music, games)
+- Create infographics from AI-analyzed data
+- "Data detective" challenge: Solve mysteries through data analysis
+- Survey your community and analyze results
+- Personal data tracking project (screen time, habits, etc.)
+
+
+MODULE 8: CAPSTONE PROJECT—YOUR AI PORTFOLIO
+Duration: 2-3 weeks
+
+Showcase your skills! Design and complete a comprehensive project that
+demonstrates your mastery of AI collaboration. Build something meaningful that
+solves a real problem or creates genuine value.
+
+Learning Objectives:
+- Plan and execute a multi-faceted AI project independently
+- Apply multiple prompting techniques in integrated fashion
+- Document process, decisions, and iterations
+- Present work professionally and reflect critically
+- Articulate ethical considerations in AI use
+
+Capstone Options:
+1. Content Creation Suite: Complete guide/magazine/multimedia project
+2. Problem-Solving Application: Address a real school/community issue
+3. Learning Resource: Comprehensive educational tool for specific subject
+4. Creative Portfolio: Collection of AI-assisted creative works
+5. Research & Analysis Project: In-depth investigation with AI assistance
+6. Custom Proposal: Student-designed project approved by instructor
+
+Capstone Components:
+- Project proposal with clear goals and success metrics
+- Process documentation: Prompts used, iterations, decision points
+- Final deliverable(s)
+- Reflection essay on learning journey
+- Presentation to peers and/or community
+
+Activities:
+- Ideation and proposal development
+- Peer feedback sessions
+- Milestone check-ins and progress documentation
+- Final presentations and portfolio showcase
+- Course reflection and future learning planning
+
+
+
+LEARNING OUTCOMES
+
+
+By completing AI Explorers, you will be able to:
+
+- Craft sophisticated prompts across multiple AI platforms and use cases
+- Apply systematic frameworks (CRAFT, chain-of-thought) to complex tasks
+- Critically evaluate AI outputs for accuracy, bias, and appropriateness
+- Use AI as a collaborative tool for research, creativity, and problem-solving
+- Generate and refine text, images, code, and data analysis using AI
+- Maintain productive multi-turn conversations with AI systems
+- Navigate ethical considerations and responsible AI use
+- Document and present AI-assisted projects professionally
+- Recognize AI limitations and know when human expertise is essential
+- Articulate the social and career implications of AI technologies
+
+
+
+ASSESSMENT & PORTFOLIO
+
+
+Your growth will be measured through:
+
+- Weekly prompt challenges and experimentation logs (30%)
+- Module mini-projects demonstrating specific skills (30%)
+- Capstone project and presentation (25%)
+- Reflection journal and critical thinking exercises (15%)
+
+You'll build a digital portfolio showcasing:
+- Your best prompts with before/after examples
+- Creative projects across different AI tools
+- Problem-solving case studies
+- Research and analysis work
+- Process documentation showing your thinking
+- Reflection on AI ethics and responsible use
+
+
+
+REQUIRED MATERIALS
+
+
+- Device with internet access (computer, tablet)
+- Free accounts on approved AI platforms (parental consent required)
+- Digital notebook/portfolio tool (Google Docs, Notion, or similar)
+- Curiosity and willingness to experiment!
+
+
+
+WHY THIS COURSE MATTERS
+
+
+AI isn't the future—it's the present. Whether you're interested in art, science,
+writing, business, healthcare, or entertainment, AI will be part of your career
+landscape. This course doesn't just teach you to use tools; it develops your
+ability to think critically, experiment systematically, and collaborate
+effectively with emerging technologies.
+
+You'll learn skills that don't exist in traditional curricula but will be
+essential for college, careers, and life in an AI-augmented world. More
+importantly, you'll understand how to use these powerful tools responsibly,
+ethically, and creatively.
+
+Are you ready to become an AI Explorer?
+
+
+

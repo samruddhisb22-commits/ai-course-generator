@@ -1,0 +1,997 @@
+{
+  "course": {
+    "grade_band": "Grades 8-10",
+    "course_name": "AI Explorers (Applied Artificial Intelligence & Prompt Engineering)",
+    "course_duration": "12-16 weeks (24-32 hours)",
+    "course_description": "A hands-on course that helps learners become confident AI users by experimenting with real AI tools, writing effective prompts, thinking critically about AI outputs, and using AI responsibly for real-world tasks.",
+    "skills": "Prompt Engineering, Critical Thinking, Creative Problem Solving, Ethical AI Use",
+    "modules": [
+      {
+        "id": 1,
+        "module_name": "AI Foundations & Your First Prompts",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "Artificial Intelligence (AI) is technology that learns patterns from large amounts of data to generate text, images, code, and more 🤖✨. In this module, students are introduced to what AI can and cannot do, how popular AI tools work at a basic level, and why humans must guide AI carefully. Real-life examples include chatbots, recommendation systems, and image generators used in everyday apps 📱."
+            }
+          },
+          {
+            "id": 2,
+            "choice_challenge": {
+              "question": "Which task is AI BEST suited for? 🤔",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Predicting patterns from large data sets",
+                  "isCorrect": true,
+                  "explanation": "AI excels at finding patterns in large amounts of data, such as recommendations or summaries 📊🤖."
+                },
+                {
+                  "id": 2,
+                  "text": "Feeling emotions like humans",
+                  "isCorrect": false,
+                  "explanation": "AI can simulate responses but does not truly feel emotions ❤️❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Making moral decisions independently",
+                  "isCorrect": false,
+                  "explanation": "AI requires human guidance for ethical decisions ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "Understanding truth without errors",
+                  "isCorrect": false,
+                  "explanation": "AI can make mistakes and hallucinations 🚫."
+                }
+              ]
+            }
+          },
+          {
+            "id": 3,
+            "fact_check": {
+              "statement": "AI always provides correct and factual answers 📚",
+              "trueExplanation": "If this were true, AI could be trusted blindly—but this is not the case ❌.",
+              "falseExplanation": "AI can generate incorrect or made-up information, so humans must verify outputs 🔍⚠️.",
+              "isCorrect": false
+            }
+          },
+          {
+            "id": 4,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "AI trained on text data 📝" },
+                { "id": 2, "text": "AI that creates images 🎨" },
+                { "id": 3, "text": "AI that helps with coding 💻" },
+                { "id": 4, "text": "AI that responds to voice 🎙️" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Text-based AI tools 🤖" },
+                { "id": 2, "text": "Image generation AI 🖼️" },
+                { "id": 3, "text": "Code generation AI ⚙️" },
+                { "id": 4, "text": "Voice-based AI 🔊" }
+              ]
+            }
+          },
+          {
+            "id": 5,
+            "concept_block": {
+              "content": "A good prompt clearly tells the AI what you want by providing context, clear instructions, and limits ✍️🧠. For example, instead of asking \"Explain climate change,\" you might ask \"Explain climate change to a 14-year-old using simple examples.\" Clear prompts lead to better results."
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "Which prompt is clearer? ✨",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Explain photosynthesis",
+                  "isCorrect": false,
+                  "explanation": "This prompt lacks audience and detail ❓."
+                },
+                {
+                  "id": 2,
+                  "text": "Explain photosynthesis for a Grade 8 student using simple language",
+                  "isCorrect": true,
+                  "explanation": "This prompt provides audience and clarity 🎯."
+                },
+                {
+                  "id": 3,
+                  "text": "Photosynthesis now",
+                  "isCorrect": false,
+                  "explanation": "This is unclear and incomplete 🚫."
+                },
+                {
+                  "id": 4,
+                  "text": "Science topic explanation",
+                  "isCorrect": false,
+                  "explanation": "Too vague to guide AI properly ⚠️."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "Humans are responsible for how AI outputs are used ⚖️",
+              "trueExplanation": "AI is a tool, and humans must decide how to use it ethically and safely 🧑‍⚖️🤝.",
+              "falseExplanation": "AI cannot be blamed independently; responsibility lies with users ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "In this module, learners discovered what AI is, explored common AI tools, and practiced writing their first prompts 🚀. You learned that AI is powerful but imperfect, and that responsible use matters. These foundations will help you move confidently into advanced prompting techniques next 🔜✨."
+            }
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "module_name": "Mastering Text Prompts—From Basic to Brilliant",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "Text-based AI becomes more powerful when prompts are structured carefully 🧩✍️. This module introduces advanced prompting techniques that help AI generate more accurate, useful, and creative responses for real tasks like studying, writing, and problem-solving."
+            }
+          },
+          {
+            "id": 2,
+            "concept_block": {
+              "content": "The CRAFT framework stands for Context, Role, Action, Format, and Tone 🛠️. Using this structure helps AI understand exactly what is expected, such as asking it to act as a teacher, explain a topic, and present it as bullet points."
+            }
+          },
+          {
+            "id": 3,
+            "choice_challenge": {
+              "question": "Which element of CRAFT defines how the answer should sound? 🎵",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Context",
+                  "isCorrect": false,
+                  "explanation": "Context explains background, not style ❌."
+                },
+                {
+                  "id": 2,
+                  "text": "Role",
+                  "isCorrect": false,
+                  "explanation": "Role defines perspective, not tone ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Tone",
+                  "isCorrect": true,
+                  "explanation": "Tone controls whether the response is formal, friendly, or simple 😊."
+                },
+                {
+                  "id": 4,
+                  "text": "Action",
+                  "isCorrect": false,
+                  "explanation": "Action defines the task, not style ⚠️."
+                }
+              ]
+            }
+          },
+          {
+            "id": 4,
+            "fact_check": {
+              "statement": "Improving a prompt often requires multiple attempts 🔁",
+              "trueExplanation": "Refining prompts based on AI output leads to better results over time 🧠✨.",
+              "falseExplanation": "One prompt is rarely perfect on the first try ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 5,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "Giving AI examples 📘" },
+                { "id": 2, "text": "Breaking tasks into steps 🪜" },
+                { "id": 3, "text": "Fixing unclear prompts 🛠️" },
+                { "id": 4, "text": "Asking AI to act as someone 🎭" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Few-shot learning ✨" },
+                { "id": 2, "text": "Prompt chaining 🔗" },
+                { "id": 3, "text": "Prompt debugging 🧪" },
+                { "id": 4, "text": "Role prompting 🤖" }
+              ]
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "Why is prompt iteration important? 🔄",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "AI improves itself automatically",
+                  "isCorrect": false,
+                  "explanation": "AI does not learn permanently from your prompts ❌."
+                },
+                {
+                  "id": 2,
+                  "text": "It helps users guide AI toward better outputs",
+                  "isCorrect": true,
+                  "explanation": "Refining prompts helps AI give clearer, more accurate responses 🎯."
+                },
+                {
+                  "id": 3,
+                  "text": "It replaces human thinking",
+                  "isCorrect": false,
+                  "explanation": "Humans must still think critically 🧠."
+                },
+                {
+                  "id": 4,
+                  "text": "It removes AI errors completely",
+                  "isCorrect": false,
+                  "explanation": "Errors can still happen ⚠️."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "AI can adapt writing style when clearly instructed ✍️",
+              "trueExplanation": "Specifying tone and format helps AI match your needs 🎨.",
+              "falseExplanation": "Without guidance, style may not match expectations ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "You now know how to structure, test, and improve text prompts using proven frameworks 🚀. These skills make AI more reliable and useful for everyday tasks. Next, you’ll apply similar ideas to creative visual tools and image generation 🎨➡️."
+            }
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "module_name": "Creative AI—Images, Art & Visual Generation",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "AI image generators turn words into visuals 🖼️✨. By describing style, mood, and details clearly, users can create artwork, illustrations, and designs using AI while understanding creative and ethical limits."
+            }
+          },
+          {
+            "id": 2,
+            "concept_block": {
+              "content": "Visual prompts include details such as art style, lighting, camera angle, and mood 🎨📷. The more specific the description, the closer the image matches your idea."
+            }
+          },
+          {
+            "id": 3,
+            "choice_challenge": {
+              "question": "Which prompt detail affects image mood the MOST? 🌈",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Lighting and color",
+                  "isCorrect": true,
+                  "explanation": "Lighting and color strongly influence mood and emotion 🌅."
+                },
+                {
+                  "id": 2,
+                  "text": "File name",
+                  "isCorrect": false,
+                  "explanation": "File names do not affect image output ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Prompt length only",
+                  "isCorrect": false,
+                  "explanation": "Length alone does not guarantee mood 🎭."
+                },
+                {
+                  "id": 4,
+                  "text": "Random words",
+                  "isCorrect": false,
+                  "explanation": "Random words confuse AI 🚫."
+                }
+              ]
+            }
+          },
+          {
+            "id": 4,
+            "fact_check": {
+              "statement": "Negative prompts tell AI what to avoid 🚫",
+              "trueExplanation": "They help remove unwanted elements like blur or extra objects 🧹.",
+              "falseExplanation": "Without negative prompts, AI may include unwanted features ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 5,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "Specifying art style 🎨" },
+                { "id": 2, "text": "Describing camera view 📸" },
+                { "id": 3, "text": "Telling AI what to avoid 🚫" },
+                { "id": 4, "text": "Improving images step-by-step 🔁" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Visual style keywords 🖌️" },
+                { "id": 2, "text": "Camera angle terms 📷" },
+                { "id": 3, "text": "Negative prompts ❌" },
+                { "id": 4, "text": "Iterative refinement 🔧" }
+              ]
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "Why must AI-generated art be used responsibly? ⚖️",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "It can copy exact human artwork",
+                  "isCorrect": false,
+                  "explanation": "AI creates new images, not exact copies ❌."
+                },
+                {
+                  "id": 2,
+                  "text": "It may raise copyright and ethics issues",
+                  "isCorrect": true,
+                  "explanation": "Responsible use avoids misuse and respects creators 🧠⚠️."
+                },
+                {
+                  "id": 3,
+                  "text": "It replaces all artists",
+                  "isCorrect": false,
+                  "explanation": "Human creativity remains essential 🎭."
+                },
+                {
+                  "id": 4,
+                  "text": "It works without human input",
+                  "isCorrect": false,
+                  "explanation": "Humans guide every prompt 🧑‍🎨."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "AI images should always be clearly labeled when used publicly 🏷️",
+              "trueExplanation": "Transparency builds trust and avoids misinformation 🤝.",
+              "falseExplanation": "Hiding AI use can mislead viewers ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "This module showed how words shape visuals, and how creativity and responsibility go hand in hand 🎨🤖. You now know how to design, refine, and evaluate AI-generated images. These skills prepare you for deeper collaboration with AI as a learning and research partner next 📘➡️."
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "module_name": "AI as Your Research & Learning Partner",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "AI can act as a powerful learning partner when used thoughtfully 📚🤖. In this module, learners explore how AI helps with research, explanations, and study support while learning how to verify information and avoid blindly trusting outputs."
+            }
+          },
+          {
+            "id": 2,
+            "choice_challenge": {
+              "question": "What is the MOST important step after getting information from AI? 🔍",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Sharing it immediately",
+                  "isCorrect": false,
+                  "explanation": "Information must be checked before sharing ❌."
+                },
+                {
+                  "id": 2,
+                  "text": "Fact-checking using reliable sources",
+                  "isCorrect": true,
+                  "explanation": "Verifying ensures accuracy and builds critical thinking 🧠✅."
+                },
+                {
+                  "id": 3,
+                  "text": "Rewriting without reading",
+                  "isCorrect": false,
+                  "explanation": "Understanding is necessary ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "Assuming it is correct",
+                  "isCorrect": false,
+                  "explanation": "AI can make mistakes 🚫."
+                }
+              ]
+            }
+          },
+          {
+            "id": 3,
+            "fact_check": {
+              "statement": "AI-generated research summaries should always be cross-checked 📖",
+              "trueExplanation": "AI may miss context or include errors, so validation is essential 🔎.",
+              "falseExplanation": "Blind trust can lead to misinformation ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 4,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "Checking AI claims 🔍" },
+                { "id": 2, "text": "Creating quizzes 📋" },
+                { "id": 3, "text": "Exploring ideas through questions ❓" },
+                { "id": 4, "text": "Using AI responsibly in school 🎓" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Fact verification ✅" },
+                { "id": 2, "text": "Study aids creation 🧠" },
+                { "id": 3, "text": "Socratic dialogue 💬" },
+                { "id": 4, "text": "Academic integrity ⚖️" }
+              ]
+            }
+          },
+          {
+            "id": 5,
+            "concept_block": {
+              "content": "AI can simplify complex topics by explaining them at different levels 🪜. Asking AI to explain a concept for different audiences helps learners understand deeply and identify gaps in their own knowledge."
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "Which prompt best supports learning? 🎯",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Give me answers only",
+                  "isCorrect": false,
+                  "explanation": "Learning requires understanding, not just answers ❌."
+                },
+                {
+                  "id": 2,
+                  "text": "Explain step-by-step with examples",
+                  "isCorrect": true,
+                  "explanation": "Step-by-step explanations support comprehension 📘."
+                },
+                {
+                  "id": 3,
+                  "text": "Summarize without sources",
+                  "isCorrect": false,
+                  "explanation": "Sources are important 🔎."
+                },
+                {
+                  "id": 4,
+                  "text": "Skip difficult parts",
+                  "isCorrect": false,
+                  "explanation": "Avoiding difficulty limits learning 🚫."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "Using AI for learning replaces the need to study 📚",
+              "trueExplanation": "This would mean no effort is required, which is incorrect ❌.",
+              "falseExplanation": "AI supports learning but does not replace effort or thinking 🧠.",
+              "isCorrect": false
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "Learners now understand how to use AI as a study and research helper while staying critical and ethical 🎓🤝. These skills set the stage for managing longer, more meaningful AI conversations next 🔄."
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "module_name": "Conversational AI & Multi-Turn Interactions",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "Conversational AI works best when users guide discussions over multiple turns 💬🤖. This module focuses on building context, refining goals, and steering conversations productively."
+            }
+          },
+          {
+            "id": 2,
+            "fact_check": {
+              "statement": "AI remembers everything forever across chats 🧠",
+              "trueExplanation": "This would mean permanent memory, which is not how most tools work ❌.",
+              "falseExplanation": "Most AI tools remember context only within a session ⚠️.",
+              "isCorrect": false
+            }
+          },
+          {
+            "id": 3,
+            "choice_challenge": {
+              "question": "When should you start a new AI conversation? 🔄",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "When the topic changes completely",
+                  "isCorrect": true,
+                  "explanation": "New topics work better with fresh context 🆕."
+                },
+                {
+                  "id": 2,
+                  "text": "After every message",
+                  "isCorrect": false,
+                  "explanation": "Continuity can be useful ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Never",
+                  "isCorrect": false,
+                  "explanation": "Old context can confuse AI 🚫."
+                },
+                {
+                  "id": 4,
+                  "text": "Only when AI makes mistakes",
+                  "isCorrect": false,
+                  "explanation": "Mistakes can often be corrected mid-chat 🛠️."
+                }
+              ]
+            }
+          },
+          {
+            "id": 4,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "Keeping context clear 📌" },
+                { "id": 2, "text": "Fixing wrong responses 🔧" },
+                { "id": 3, "text": "Continuing useful chats 🔁" },
+                { "id": 4, "text": "Saving useful outputs 💾" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Context management 🧠" },
+                { "id": 2, "text": "Conversation redirection ➡️" },
+                { "id": 3, "text": "Multi-turn interaction 💬" },
+                { "id": 4, "text": "Conversation logging 📝" }
+              ]
+            }
+          },
+          {
+            "id": 5,
+            "concept_block": {
+              "content": "Clear follow-up questions help AI refine its answers 🎯. By reacting thoughtfully to responses, users can guide conversations toward better results."
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "What improves long AI conversations MOST? 🤝",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Clear goals",
+                  "isCorrect": true,
+                  "explanation": "Goals guide the conversation direction 🧭."
+                },
+                {
+                  "id": 2,
+                  "text": "Random prompts",
+                  "isCorrect": false,
+                  "explanation": "Randomness reduces clarity ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Ignoring mistakes",
+                  "isCorrect": false,
+                  "explanation": "Mistakes should be corrected ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "Very short answers",
+                  "isCorrect": false,
+                  "explanation": "Detail is often helpful 📘."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "Documenting AI conversations helps learning 📝",
+              "trueExplanation": "Reviewing past prompts and outputs builds reflection 🧠.",
+              "falseExplanation": "Without records, learning progress is harder to track ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "Learners can now manage extended AI conversations confidently 💬✨. These skills prepare them to collaborate with AI on logic and code-based tasks next 💻➡️."
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "module_name": "AI for Code & Logic—No Programming Experience Needed",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "AI can help users understand and generate simple code even without prior experience 💻🤖. This module focuses on logical thinking, clarity, and responsible use of code-generating tools."
+            }
+          },
+          {
+            "id": 2,
+            "fact_check": {
+              "statement": "AI-generated code always works perfectly ⚙️",
+              "trueExplanation": "Perfect code would need no testing, which is unrealistic ❌.",
+              "falseExplanation": "AI code must be tested and reviewed by humans 🔍.",
+              "isCorrect": false
+            }
+          },
+          {
+            "id": 3,
+            "choice_challenge": {
+              "question": "What should a good code prompt include? 🧩",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Clear inputs and expected outputs",
+                  "isCorrect": true,
+                  "explanation": "Clarity helps AI generate useful code 🎯."
+                },
+                {
+                  "id": 2,
+                  "text": "Only the problem name",
+                  "isCorrect": false,
+                  "explanation": "Too vague ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Random commands",
+                  "isCorrect": false,
+                  "explanation": "Randomness causes errors 🚫."
+                },
+                {
+                  "id": 4,
+                  "text": "No explanation",
+                  "isCorrect": false,
+                  "explanation": "Explanation improves accuracy ⚠️."
+                }
+              ]
+            }
+          },
+          {
+            "id": 4,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "Breaking problems into steps 🪜" },
+                { "id": 2, "text": "Checking code results 🧪" },
+                { "id": 3, "text": "Understanding logic 🔍" },
+                { "id": 4, "text": "Using AI responsibly 💡" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Pseudocode ✍️" },
+                { "id": 2, "text": "Testing 🔧" },
+                { "id": 3, "text": "Computational thinking 🧠" },
+                { "id": 4, "text": "Ethical coding ⚖️" }
+              ]
+            }
+          },
+          {
+            "id": 5,
+            "concept_block": {
+              "content": "AI can explain code line by line, making it easier to learn concepts like variables and loops 📘. This helps learners build confidence without memorizing syntax."
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "Why should AI-generated code be reviewed by humans? 👀",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "To catch errors or security issues",
+                  "isCorrect": true,
+                  "explanation": "Human review ensures safety and accuracy 🔒."
+                },
+                {
+                  "id": 2,
+                  "text": "Because AI dislikes feedback",
+                  "isCorrect": false,
+                  "explanation": "AI has no feelings ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "To make code longer",
+                  "isCorrect": false,
+                  "explanation": "Length does not equal quality ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "To avoid learning",
+                  "isCorrect": false,
+                  "explanation": "Reviewing helps learning 🧠."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "AI-assisted coding still requires logical thinking 🧠",
+              "trueExplanation": "Humans guide the logic and goals 🤝.",
+              "falseExplanation": "Without logic, code fails ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "Learners now see AI as a coding helper, not a replacement 💻✨. These skills lead naturally into using AI for analyzing and understanding data next 📊➡️."
+            }
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "module_name": "Data Analysis & Insights with AI",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "AI can help analyze data, find patterns, and explain trends 📊🤖. This module introduces data thinking without requiring advanced math skills."
+            }
+          },
+          {
+            "id": 2,
+            "choice_challenge": {
+              "question": "What is the FIRST step in data analysis? 🧩",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Asking a clear question",
+                  "isCorrect": true,
+                  "explanation": "Good questions guide useful analysis 🎯."
+                },
+                {
+                  "id": 2,
+                  "text": "Making charts",
+                  "isCorrect": false,
+                  "explanation": "Charts come later ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Guessing results",
+                  "isCorrect": false,
+                  "explanation": "Analysis must be evidence-based ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "Ignoring data privacy",
+                  "isCorrect": false,
+                  "explanation": "Privacy is essential 🔒."
+                }
+              ]
+            }
+          },
+          {
+            "id": 3,
+            "fact_check": {
+              "statement": "AI-generated insights should be interpreted carefully 🧐",
+              "trueExplanation": "AI may misinterpret data without context 🔍.",
+              "falseExplanation": "Blind trust can mislead ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 4,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "Finding trends 📈" },
+                { "id": 2, "text": "Comparing values ⚖️" },
+                { "id": 3, "text": "Protecting personal data 🔒" },
+                { "id": 4, "text": "Explaining results 🗣️" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Pattern recognition 🔍" },
+                { "id": 2, "text": "Comparative analysis 📊" },
+                { "id": 3, "text": "Data ethics ⚠️" },
+                { "id": 4, "text": "Data storytelling 📘" }
+              ]
+            }
+          },
+          {
+            "id": 5,
+            "concept_block": {
+              "content": "AI can turn raw numbers into understandable explanations, making data useful for decisions 📊➡️🧠."
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "Why is data privacy important? 🔐",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "To protect personal information",
+                  "isCorrect": true,
+                  "explanation": "Privacy prevents misuse of data 🔒."
+                },
+                {
+                  "id": 2,
+                  "text": "To slow analysis",
+                  "isCorrect": false,
+                  "explanation": "Privacy does not slow learning ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "To hide mistakes",
+                  "isCorrect": false,
+                  "explanation": "Transparency matters ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "To confuse AI",
+                  "isCorrect": false,
+                  "explanation": "Privacy is for people, not AI 🚫."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "Data can be misleading if taken out of context 📉",
+              "trueExplanation": "Context ensures correct interpretation 🧠.",
+              "falseExplanation": "Numbers alone do not tell the full story ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "Learners now understand how to question, analyze, and present data responsibly 📊✨. These skills are essential for completing the final capstone project next 🏁➡️."
+            }
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "module_name": "Capstone Project—Your AI Portfolio",
+        "learning_units": [
+          {
+            "id": 1,
+            "concept_block": {
+              "content": "The capstone project brings together all skills learned so far 🏗️🤖. Learners plan and build a meaningful project using AI responsibly and creatively."
+            }
+          },
+          {
+            "id": 2,
+            "choice_challenge": {
+              "question": "What is the FIRST step in a capstone project? 🧠",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "Defining goals and success criteria",
+                  "isCorrect": true,
+                  "explanation": "Clear goals guide the entire project 🎯."
+                },
+                {
+                  "id": 2,
+                  "text": "Using AI immediately",
+                  "isCorrect": false,
+                  "explanation": "Planning comes first ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "Final presentation",
+                  "isCorrect": false,
+                  "explanation": "Presentations come later ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "Skipping documentation",
+                  "isCorrect": false,
+                  "explanation": "Documentation is essential 📝."
+                }
+              ]
+            }
+          },
+          {
+            "id": 3,
+            "fact_check": {
+              "statement": "Documenting prompts and iterations is part of learning 🧾",
+              "trueExplanation": "Reflection shows growth and improvement 📈.",
+              "falseExplanation": "Without documentation, progress is unclear ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 4,
+            "pair_match": {
+              "questions": [
+                { "id": 1, "text": "Project planning 🗂️" },
+                { "id": 2, "text": "Using multiple AI skills 🔧" },
+                { "id": 3, "text": "Reflecting on learning 🪞" },
+                { "id": 4, "text": "Sharing results 🎤" }
+              ],
+              "answers": [
+                { "id": 1, "text": "Proposal creation ✍️" },
+                { "id": 2, "text": "Skill integration 🔗" },
+                { "id": 3, "text": "Reflection essay 📘" },
+                { "id": 4, "text": "Presentation 🖥️" }
+              ]
+            }
+          },
+          {
+            "id": 5,
+            "concept_block": {
+              "content": "Ethical considerations must be addressed in every AI project ⚖️. Learners explain how AI was used responsibly and transparently."
+            }
+          },
+          {
+            "id": 6,
+            "choice_challenge": {
+              "question": "Why is reflection important after a project? 🪞",
+              "options": [
+                {
+                  "id": 1,
+                  "text": "To understand strengths and areas to improve",
+                  "isCorrect": true,
+                  "explanation": "Reflection supports future growth 🌱."
+                },
+                {
+                  "id": 2,
+                  "text": "To finish quickly",
+                  "isCorrect": false,
+                  "explanation": "Speed is not the goal ❌."
+                },
+                {
+                  "id": 3,
+                  "text": "To avoid feedback",
+                  "isCorrect": false,
+                  "explanation": "Feedback helps learning ⚠️."
+                },
+                {
+                  "id": 4,
+                  "text": "To replace effort",
+                  "isCorrect": false,
+                  "explanation": "Effort is still required 🧠."
+                }
+              ]
+            }
+          },
+          {
+            "id": 7,
+            "fact_check": {
+              "statement": "Capstone projects demonstrate real-world AI skills 🌍",
+              "trueExplanation": "Projects show practical application beyond theory ✅.",
+              "falseExplanation": "Skills must be applied, not just discussed ❌.",
+              "isCorrect": true
+            }
+          },
+          {
+            "id": 8,
+            "concept_block": {
+              "content": "By completing the capstone, learners showcase their ability to collaborate with AI thoughtfully, creatively, and ethically 🎓🤖. These skills prepare them for future studies, careers, and responsible AI use in everyday life 🚀."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+
+

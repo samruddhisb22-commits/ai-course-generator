@@ -1,0 +1,672 @@
+{
+"course": {
+"grade_band": "Grade 1–4",
+"course_name": "Digital Explorers (Digital Literacy)",
+"course_duration": "24–32 weeks (6–8 months)",
+"course_description": "A playful and hands-on introduction to the digital world where young learners build confidence using devices safely, kindly, and creatively through guided practice and real-life connections.",
+"skills": "Digital awareness, Device navigation, Online safety, Creative expression, Collaboration",
+"modules": [
+{
+"id": 1,
+"module_name": "Meet Your Digital Tools",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Digital devices are tools that help us learn, play, and create 🌟 In this module, students explore common devices like computers and tablets and learn how to use them safely and gently. Real-life examples include using a tablet to draw or a computer to watch a learning video with an adult 👩‍🏫💻"
+}
+},
+{
+"id": 2,
+"choice_challenge": {
+"question": "Which of these is a digital device? 📱",
+"options": [
+{
+"id": 1,
+"text": "Tablet",
+"isCorrect": true,
+"explanation": "Correct! A tablet is a digital device used for learning and fun 🎉"
+},
+{
+"id": 2,
+"text": "Notebook",
+"isCorrect": false,
+"explanation": "A notebook is useful, but it is not a digital device 📒"
+},
+{
+"id": 3,
+"text": "Pencil",
+"isCorrect": false,
+"explanation": "A pencil is not digital, but it is great for writing ✏️"
+}
+]
+}
+},
+{
+"id": 3,
+"fact_check": {
+"statement": "We should be gentle with digital devices 🤲",
+"trueExplanation": "Yes! Gentle hands help devices last longer and stay safe 😊",
+"falseExplanation": "Being rough can break devices and cause problems 😟",
+"isCorrect": true
+}
+},
+{
+"id": 4,
+"concept_block": {
+"content": "Devices have parts like screens, buttons, and icons 🔘 Screens show pictures and words, and buttons help us control what happens. For example, tapping an icon can open a drawing app 🎨"
+}
+},
+{
+"id": 5,
+"pair_match": {
+"questions": [
+{
+"id": 1,
+"text": "Screen 📺"
+},
+{
+"id": 2,
+"text": "Button 🔘"
+},
+{
+"id": 3,
+"text": "Mouse 🖱️"
+},
+{
+"id": 4,
+"text": "Keyboard ⌨️"
+}
+],
+"answers": [
+{
+"id": 1,
+"text": "Shows pictures and words 👀"
+},
+{
+"id": 2,
+"text": "Helps control the device 👉"
+},
+{
+"id": 3,
+"text": "Moves the pointer 🐭"
+},
+{
+"id": 4,
+"text": "Used for typing letters ✍️"
+}
+]
+}
+},
+{
+"id": 6,
+"fact_check": {
+"statement": "It is okay to eat food while using a device 🍪",
+"trueExplanation": "Food can spill and damage devices 😬",
+"falseExplanation": "Correct! We should keep food away to protect devices 👍",
+"isCorrect": false
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "Healthy screen time means taking breaks ⏰ After using a device, moving your body or resting your eyes helps you feel good. For example, standing up and stretching after watching a video 🧘"
+}
+},
+{
+"id": 8,
+"choice_challenge": {
+"question": "What should you do after using a screen for some time? 👀",
+"options": [
+{
+"id": 1,
+"text": "Take a short break",
+"isCorrect": true,
+"explanation": "Great choice! Breaks keep our eyes and body healthy 🌈"
+},
+{
+"id": 2,
+"text": "Keep staring at the screen",
+"isCorrect": false,
+"explanation": "Too much screen time can make us tired 😴"
+},
+{
+"id": 3,
+"text": "Hide the device",
+"isCorrect": false,
+"explanation": "We should put devices away safely, not hide them 😊"
+}
+]
+}
+},
+{
+"id": 9,
+"concept_block": {
+"content": "You’ve learned what digital devices are, how to care for them, and how to use them in a healthy way 🎉 Remember to use gentle hands, take breaks, and ask adults for help when needed. These skills will help you as you learn to do even more with technology next!"
+}
+}
+]
+},
+{
+"id": 2,
+"module_name": "Becoming a Smart Navigator",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Digital spaces need organizing just like our school bags 🎒 In this module, students learn how to open apps, move between screens, and keep their digital work neat and easy to find using simple steps 📂"
+}
+},
+{
+"id": 2,
+"concept_block": {
+"content": "Apps are programs we open to do things like draw, read, or learn 🎨📘 Tapping an icon can open an app, and closing it when finished keeps the device tidy."
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "What does an app help us do? 📱",
+"options": [
+{
+"id": 1,
+"text": "Play, learn, or create",
+"isCorrect": true,
+"explanation": "Yes! Apps help us do many helpful activities 🌟"
+},
+{
+"id": 2,
+"text": "Wash our hands",
+"isCorrect": false,
+"explanation": "Handwashing is important, but not done with apps 🚿"
+},
+{
+"id": 3,
+"text": "Tie our shoes",
+"isCorrect": false,
+"explanation": "That’s a real-world skill, not a digital one 👟"
+}
+]
+}
+},
+{
+"id": 4,
+"fact_check": {
+"statement": "Saving work helps us find it later 💾",
+"trueExplanation": "Correct! Saving keeps our drawings and writing safe 😊",
+"falseExplanation": "If we don’t save, our work can be lost 😕",
+"isCorrect": true
+}
+},
+{
+"id": 5,
+"pair_match": {
+"questions": [
+{
+"id": 1,
+"text": "Folder 📁"
+},
+{
+"id": 2,
+"text": "File 📄"
+},
+{
+"id": 3,
+"text": "Back button ⬅️"
+},
+{
+"id": 4,
+"text": "Home button 🏠"
+}
+],
+"answers": [
+{
+"id": 1,
+"text": "Holds many files together 🗂️"
+},
+{
+"id": 2,
+"text": "One piece of saved work ✏️"
+},
+{
+"id": 3,
+"text": "Goes to the previous page 🔙"
+},
+{
+"id": 4,
+"text": "Returns to the start screen 🌈"
+}
+]
+}
+},
+{
+"id": 6,
+"concept_block": {
+"content": "Web browsers help us visit websites with adult help 🌐 Buttons like back and home make moving around easier, just like turning pages in a book 📖"
+}
+},
+{
+"id": 7,
+"choice_challenge": {
+"question": "Who should help when using websites? 👩‍👧",
+"options": [
+{
+"id": 1,
+"text": "A trusted adult",
+"isCorrect": true,
+"explanation": "Yes! Adults help keep us safe online 👍"
+},
+{
+"id": 2,
+"text": "No one",
+"isCorrect": false,
+"explanation": "We should never explore websites alone at this age 🚫"
+},
+{
+"id": 3,
+"text": "A stranger",
+"isCorrect": false,
+"explanation": "Strangers should not help with online activities ❌"
+}
+]
+}
+},
+{
+"id": 8,
+"fact_check": {
+"statement": "Keeping digital work organized makes learning easier 📂",
+"trueExplanation": "Yes! Organized work is quicker to find and less confusing 😊",
+"falseExplanation": "Messy files can slow us down 😖",
+"isCorrect": true
+}
+},
+{
+"id": 9,
+"concept_block": {
+"content": "Great navigating! You now know how to open apps, save work, and keep things organized 🌟 These skills help you feel confident using digital tools and prepare you for creating and sharing exciting projects next."
+}
+}
+]
+},
+{
+"id": 3,
+"module_name": "Creative Digital Expression",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Technology can be a place to share ideas and imagination 🎨💡 In this module, students learn how to create pictures, write stories, and mix words, images, and sounds to express themselves using digital tools."
+}
+},
+{
+"id": 2,
+"concept_block": {
+"content": "Digital drawing tools let us paint, color, and design using screens 🖌️ Students explore brushes, colors, and shapes just like using crayons or paints on paper."
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "What can you use a drawing app for? 🎨",
+"options": [
+{
+"id": 1,
+"text": "Making pictures and designs",
+"isCorrect": true,
+"explanation": "Yes! Drawing apps help us create art digitally 🌈"
+},
+{
+"id": 2,
+"text": "Cooking food",
+"isCorrect": false,
+"explanation": "Cooking happens in the kitchen, not on a device 🍳"
+},
+{
+"id": 3,
+"text": "Cleaning your room",
+"isCorrect": false,
+"explanation": "That’s an offline activity 🧹"
+}
+]
+}
+},
+{
+"id": 4,
+"fact_check": {
+"statement": "We can type stories using a keyboard ⌨️",
+"trueExplanation": "Correct! Typing helps us write words and stories on a device 📖",
+"falseExplanation": "Typing is one of the main ways to write digitally ✨",
+"isCorrect": true
+}
+},
+{
+"id": 5,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Font 🅰️" },
+{ "id": 2, "text": "Color 🎨" },
+{ "id": 3, "text": "Picture 🖼️" },
+{ "id": 4, "text": "Audio 🎧" }
+],
+"answers": [
+{ "id": 1, "text": "Style of letters ✍️" },
+{ "id": 2, "text": "Makes text or art bright 🌈" },
+{ "id": 3, "text": "Shows images visually 👀" },
+{ "id": 4, "text": "Lets us hear sounds 🔊" }
+]
+}
+},
+{
+"id": 6,
+"concept_block": {
+"content": "Students can add pictures to their writing to make stories more fun 📚✨ Combining words and images helps share ideas clearly."
+}
+},
+{
+"id": 7,
+"choice_challenge": {
+"question": "Who should give permission before recording audio? 🎙️",
+"options": [
+{
+"id": 1,
+"text": "A trusted adult",
+"isCorrect": true,
+"explanation": "Correct! Adults help us use recording tools safely 👍"
+},
+{
+"id": 2,
+"text": "Anyone online",
+"isCorrect": false,
+"explanation": "We should not ask strangers ❌"
+},
+{
+"id": 3,
+"text": "No one",
+"isCorrect": false,
+"explanation": "Permission is important for safety 🚦"
+}
+]
+}
+},
+{
+"id": 8,
+"fact_check": {
+"statement": "Digital tools can help tell stories in fun ways 📖",
+"trueExplanation": "Yes! Pictures, text, and sound make stories exciting 🌟",
+"falseExplanation": "Digital tools are great for creative storytelling 🎭",
+"isCorrect": true
+}
+},
+{
+"id": 9,
+"concept_block": {
+"content": "You are now a digital creator 🎉 You’ve learned how to draw, write, and share ideas using technology. These creative skills will help you communicate and explore even more digital tools ahead."
+}
+}
+]
+},
+{
+"id": 4,
+"module_name": "Safe and Kind Digital Citizens",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Being online is like being in a community 🤝 This module helps students learn how to stay safe, be kind, and ask trusted adults for help while using technology."
+}
+},
+{
+"id": 2,
+"concept_block": {
+"content": "Some information is private and should be protected 🔒 Things like your full name, address, or passwords should only be shared with trusted adults."
+}
+},
+{
+"id": 3,
+"fact_check": {
+"statement": "It is okay to share passwords with friends 🤫",
+"trueExplanation": "Passwords should always stay private 🔐",
+"falseExplanation": "Correct! Passwords must only be shared with trusted adults 👍",
+"isCorrect": false
+}
+},
+{
+"id": 4,
+"choice_challenge": {
+"question": "Who can help if something online feels wrong? 🚨",
+"options": [
+{
+"id": 1,
+"text": "A trusted adult",
+"isCorrect": true,
+"explanation": "Yes! Adults help keep us safe 😊"
+},
+{
+"id": 2,
+"text": "A stranger",
+"isCorrect": false,
+"explanation": "Strangers are not safe helpers ❌"
+},
+{
+"id": 3,
+"text": "Ignore it",
+"isCorrect": false,
+"explanation": "We should always tell an adult 🚫"
+}
+]
+}
+},
+{
+"id": 5,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Kind message 💬" },
+{ "id": 2, "text": "Private info 🔒" },
+{ "id": 3, "text": "Trusted adult 👨‍👩‍👧" },
+{ "id": 4, "text": "Break time ⏰" }
+],
+"answers": [
+{ "id": 1, "text": "Makes others feel good 😊" },
+{ "id": 2, "text": "Should be kept safe 🛡️" },
+{ "id": 3, "text": "Helps with problems 🤝" },
+{ "id": 4, "text": "Rest from screens 🧘" }
+]
+}
+},
+{
+"id": 6,
+"concept_block": {
+"content": "Being kind online means using polite words and never sending mean messages 💖 Digital kindness is just like real-life kindness."
+}
+},
+{
+"id": 7,
+"fact_check": {
+"statement": "Not everything online is real 🌐",
+"trueExplanation": "Correct! Some things online can be fake or confusing 🤔",
+"falseExplanation": "We must always check with adults 🧠",
+"isCorrect": true
+}
+},
+{
+"id": 8,
+"concept_block": {
+"content": "Great job learning about safety and kindness 🌟 These habits help you stay protected and happy online and prepare you to explore information wisely next."
+}
+}
+]
+},
+{
+"id": 5,
+"module_name": "Information Explorers",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Technology can help answer our questions 🔍 In this module, students learn how to explore information safely with adult guidance."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "Everything online is true 📱",
+"trueExplanation": "Online information must be checked ❗",
+"falseExplanation": "Correct! Not all information online is true 👍",
+"isCorrect": false
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "What should you do before believing online information? 🤔",
+"options": [
+{
+"id": 1,
+"text": "Ask a trusted adult",
+"isCorrect": true,
+"explanation": "Yes! Adults help check facts 🧠"
+},
+{
+"id": 2,
+"text": "Share it right away",
+"isCorrect": false,
+"explanation": "Sharing without checking is unsafe 🚫"
+},
+{
+"id": 3,
+"text": "Ignore it forever",
+"isCorrect": false,
+"explanation": "We should learn safely, not ignore 📘"
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Search 🔎" },
+{ "id": 2, "text": "Link 🔗" },
+{ "id": 3, "text": "Fact 📘" },
+{ "id": 4, "text": "Adult help 👩‍🏫" }
+],
+"answers": [
+{ "id": 1, "text": "Finds information 📚" },
+{ "id": 2, "text": "Takes you to a page 🌐" },
+{ "id": 3, "text": "Something that is true ✅" },
+{ "id": 4, "text": "Keeps learning safe 🛡️" }
+]
+}
+},
+{
+"id": 5,
+"concept_block": {
+"content": "Pictures online can be real photos or drawings 🖼️ Learning the difference helps us understand information better."
+}
+},
+{
+"id": 6,
+"fact_check": {
+"statement": "It is good to ask questions when learning 💭",
+"trueExplanation": "Yes! Questions help us learn more 🌟",
+"falseExplanation": "Asking questions is important 👍",
+"isCorrect": true
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "You are becoming a smart information explorer 🧭 You now know how to search safely, ask questions, and check facts with help."
+}
+}
+]
+},
+{
+"id": 6,
+"module_name": "Collaborative Creators",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Working together makes learning fun 🤝 In this module, students use digital tools to create and share projects as a team."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "Sharing devices means taking turns 🎲",
+"trueExplanation": "Correct! Taking turns is fair and kind 😊",
+"falseExplanation": "Sharing helps everyone learn 🤝",
+"isCorrect": true
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "What is good feedback? 💬",
+"options": [
+{
+"id": 1,
+"text": "Kind and helpful words",
+"isCorrect": true,
+"explanation": "Yes! Kind feedback helps others grow 🌱"
+},
+{
+"id": 2,
+"text": "Mean comments",
+"isCorrect": false,
+"explanation": "Mean words hurt feelings ❌"
+},
+{
+"id": 3,
+"text": "No response",
+"isCorrect": false,
+"explanation": "Feedback helps learning 👍"
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Teamwork 🤝" },
+{ "id": 2, "text": "Turn-taking 🎲" },
+{ "id": 3, "text": "Presentation 🎤" },
+{ "id": 4, "text": "Celebration 🎉" }
+],
+"answers": [
+{ "id": 1, "text": "Working together 👯" },
+{ "id": 2, "text": "Everyone gets a chance ⏱️" },
+{ "id": 3, "text": "Showing your work 🖥️" },
+{ "id": 4, "text": "Being proud of learning 🌟" }
+]
+}
+},
+{
+"id": 5,
+"concept_block": {
+"content": "Sharing digital projects helps build confidence 🎨📢 Presenting work teaches students to speak proudly about what they made."
+}
+},
+{
+"id": 6,
+"fact_check": {
+"statement": "We should respect others' ideas 💡",
+"trueExplanation": "Yes! Respect makes teamwork successful 🤝",
+"falseExplanation": "Respect helps everyone feel valued ❤️",
+"isCorrect": true
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "Congratulations 🎊 You’ve completed the Digital Explorers course! You can now use technology safely, creatively, and kindly while working with others."
+}
+}
+]
+}
+]
+}
+}
+

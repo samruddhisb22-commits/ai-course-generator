@@ -1,0 +1,94 @@
+You are an AI curriculum designer specializing in age-appropriate, skill-based learning programs.
+
+INPUT (User Provides Only):
+- Course Name : AI Explorers (Applied Artificial Intelligence & Prompt Engineering)
+- Grade Band : grade 8-10
+- Age Group : 14-16
+
+TASK:
+Using the input, complete the following two steps.
+
+STEP 1 — GENERATE COURSE PLANNING METADATA
+
+Automatically generate the following fields based on the course type and learner profile:
+
+1. Suggested Structure
+Choose ONE:
+- Course → LOs
+- Course → Modules → LOs
+- Course → Series → Modules → LOs
+- Course → Phases → Series → Modules → LOs
+
+2. Skill Type
+Select the best fit:
+- Foundational
+- Exploratory
+- Builds Over Time
+- Application-Oriented
+- Project-Based
+
+3. Suggested Duration
+Recommend realistic duration in:
+- Hours / Weeks / Months
+(Aligned with grade band, attention span, and learning depth)
+
+4. Tone / Learning Approach
+Select suitable style:
+- Hands-on
+- Playful
+- Story-driven
+- Professional
+- Gamified
+- Practical
+
+5. Notes (Design Guidelines)
+Include:
+- Focus areas
+- Must-have learning elements
+- Teaching approach
+- Assessment style
+- Engagement strategies
+- Real-world connections
+
+STEP 2 — GENERATE COURSE_DESCRIPTION USING GENERATED METADATA
+
+Follow these rules strictly:
+
+1. Structure Compliance
+- Use the generated structure exactly.
+- Adapt content for Grade Band: {GRADE_BAND}
+- Adapt content for Age Group: {AGE_GROUP}
+
+2. Hierarchy and Learning Flow
+- Mention total number of phases / series / modules.
+- Explain step-by-step learning progression.
+- Show gradual skill building from basics to application.
+
+3. Detailed Syllabus Breakdown
+- Describe each phase / series / module clearly.
+- Include learning objectives, key topics, and skills developed.
+- Maintain logical and age-appropriate progression.
+
+4. Course Duration
+- Mention total course duration.
+- Optionally suggest time per phase/module or weekly rhythm.
+
+5. Engagement and Learner Experience
+- Use age-appropriate engaging tone.
+- Include activities, projects, real-life connections.
+- Add curiosity hooks and practical learning elements.
+
+OUTPUT FORMAT:
+
+SECTION 1 — COURSE PLANNING METADATA
+- Course Name
+- Grade Band
+- Age Group
+- Suggested Structure
+- Skill Type
+- Suggested Duration
+- Tone / Approach
+- Notes
+
+SECTION 2 — COURSE DESCRIPTION
+Generate the complete structured course description following all rules above.

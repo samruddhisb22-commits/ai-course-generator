@@ -1,0 +1,718 @@
+{
+"course": {
+"grade_band": "Grade 5-7",
+"course_name": "Money Sense (Practical Financial Literacy)",
+"course_duration": "12 weeks (24-30 hours)",
+"course_description": "Money Sense helps students build real-life money skills they can use every day. Learners explore how money works, how to earn it, how to spend wisely, and how to make smart choices through hands-on activities, simple math, and practical decision-making.",
+"skills": "Financial decision-making, Basic money math, Real-world problem solving",
+"modules": [
+{
+"id": 1,
+"module_name": "Money Basics - Understanding What Money Really Is",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Money is something we use every day to buy things and exchange value 💰. In this module, you will learn what money really is, why people use it, and how it helps us trade fairly. You will explore coins, notes, cards, and digital money using real-life examples like shopping, school canteens, and online payments 📱."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "Money is only useful if it is made of paper or metal 🪙.",
+"trueExplanation": "This would be true if money existed only as cash, but today money can also be digital 💳.",
+"falseExplanation": "Money can be physical like coins and notes, or digital like cards and apps 💻.",
+"isCorrect": false
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "Which of these is an example of digital money? 💡",
+"options": [
+{
+"id": 1,
+"text": "Coins in a wallet",
+"isCorrect": false,
+"explanation": "Coins are physical money you can touch 🪙."
+},
+{
+"id": 2,
+"text": "Payment made using a mobile app",
+"isCorrect": true,
+"explanation": "Mobile payments use digital money stored electronically 📱."
+},
+{
+"id": 3,
+"text": "Paper notes",
+"isCorrect": false,
+"explanation": "Notes are physical cash 💵."
+},
+{
+"id": 4,
+"text": "Bartering toys",
+"isCorrect": false,
+"explanation": "Barter means trading without money 🤝."
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Coins 🪙" },
+{ "id": 2, "text": "Debit card 💳" },
+{ "id": 3, "text": "Mobile wallet 📱" },
+{ "id": 4, "text": "Barter system 🔄" }
+],
+"answers": [
+{ "id": 1, "text": "Physical money you can touch ✋" },
+{ "id": 2, "text": "Plastic card linked to a bank 🏦" },
+{ "id": 3, "text": "Money stored on a phone 📲" },
+{ "id": 4, "text": "Exchange without using money 🤝" }
+]
+}
+},
+{
+"id": 5,
+"fact_check": {
+"statement": "People earn money by providing work, skills, or services 🧑‍🔧.",
+"trueExplanation": "People earn money by working, running businesses, or using skills 🎯.",
+"falseExplanation": "Money is not given for free; it is earned by creating value 💡.",
+"isCorrect": true
+}
+},
+{
+"id": 6,
+"choice_challenge": {
+"question": "Why do people use money instead of bartering today? 🤔",
+"options": [
+{
+"id": 1,
+"text": "Money makes trading easier and fairer",
+"isCorrect": true,
+"explanation": "Money gives a clear value to goods and services ⚖️."
+},
+{
+"id": 2,
+"text": "Bartering is illegal",
+"isCorrect": false,
+"explanation": "Bartering is allowed but not always practical 🔄."
+},
+{
+"id": 3,
+"text": "Money is only used in cities",
+"isCorrect": false,
+"explanation": "Money is used everywhere 🌍."
+},
+{
+"id": 4,
+"text": "Money has no rules",
+"isCorrect": false,
+"explanation": "Money systems follow clear rules 🧾."
+}
+]
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "You now understand what money is, how it is used, and how people earn it 🌟. Knowing the difference between physical and digital money helps you handle real-life situations confidently. This foundation will help you explore earning, spending, and saving in smarter ways in the next module 🚀."
+}
+}
+]
+},
+{
+"id": 2,
+"module_name": "Earning & Entrepreneurship - Where Money Comes From",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Money is earned by doing work or providing value 💼. In this module, you will learn how kids and adults earn money, how skills can turn into income, and how small ideas can become businesses. You will explore earning through chores, services, and creative ideas 🎨."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "Only adults can earn money 💸.",
+"trueExplanation": "This would be true if earning required full-time jobs only 👔.",
+"falseExplanation": "Kids can earn money through chores, services, and small projects 🧹.",
+"isCorrect": false
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "Which is a fair way for a student to earn money? 🙂",
+"options": [
+{
+"id": 1,
+"text": "Completing agreed chores",
+"isCorrect": true,
+"explanation": "Doing agreed work creates value and trust 🤝."
+},
+{
+"id": 2,
+"text": "Taking money without asking",
+"isCorrect": false,
+"explanation": "This is not earning and breaks trust ❌."
+},
+{
+"id": 3,
+"text": "Borrowing and never returning",
+"isCorrect": false,
+"explanation": "Borrowing is not earning 💭."
+},
+{
+"id": 4,
+"text": "Guessing lottery numbers",
+"isCorrect": false,
+"explanation": "This is not a reliable earning method 🎟️."
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Chores 🧹" },
+{ "id": 2, "text": "Skills 🎯" },
+{ "id": 3, "text": "Small business 🏪" },
+{ "id": 4, "text": "Dependability ⏰" }
+],
+"answers": [
+{ "id": 1, "text": "Helping at home for pay 🏠" },
+{ "id": 2, "text": "Things you are good at 💡" },
+{ "id": 3, "text": "Selling a product or service 💼" },
+{ "id": 4, "text": "Being reliable and trusted 🤝" }
+]
+}
+},
+{
+"id": 5,
+"fact_check": {
+"statement": "People pay more for work that is done well and on time ⏱️.",
+"trueExplanation": "Quality and reliability increase value 🌟.",
+"falseExplanation": "Poor or late work reduces trust and payment 📉.",
+"isCorrect": true
+}
+},
+{
+"id": 6,
+"choice_challenge": {
+"question": "What is entrepreneurship? 🚀",
+"options": [
+{
+"id": 1,
+"text": "Creating value by solving problems",
+"isCorrect": true,
+"explanation": "Entrepreneurs solve problems and earn money 💡."
+},
+{
+"id": 2,
+"text": "Spending all your money",
+"isCorrect": false,
+"explanation": "Spending is not entrepreneurship 💸."
+},
+{
+"id": 3,
+"text": "Avoiding work",
+"isCorrect": false,
+"explanation": "Entrepreneurs work hard 🛠️."
+},
+{
+"id": 4,
+"text": "Waiting for money to appear",
+"isCorrect": false,
+"explanation": "Money comes from effort and ideas 🌱."
+}
+]
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "You learned that money comes from effort, skills, and creativity 🌈. By understanding how earning works, you can respect money and feel confident about creating value. Next, you will learn how to spend money wisely and make smart choices 🛒."
+}
+}
+]
+},
+{
+"id": 3,
+"module_name": "Smart Spending - Making Your Money Go Further",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Spending wisely helps your money last longer 🛍️. In this module, you will learn how to tell the difference between needs and wants, compare options, and avoid impulse buying. These skills help you make thoughtful money choices every day 💭."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "Needs are things you can live without, while wants are essential 🧠.",
+"trueExplanation": "This would reverse the meaning of needs and wants ❌.",
+"falseExplanation": "Needs are essentials like food, while wants are extras 🎮.",
+"isCorrect": false
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "Which of these is a need? 🥗",
+"options": [
+{
+"id": 1,
+"text": "Food",
+"isCorrect": true,
+"explanation": "Food is essential for living 🍎."
+},
+{
+"id": 2,
+"text": "Video game",
+"isCorrect": false,
+"explanation": "Games are wants 🎮."
+},
+{
+"id": 3,
+"text": "Toy collection",
+"isCorrect": false,
+"explanation": "Toys are optional 🧸."
+},
+{
+"id": 4,
+"text": "Designer shoes",
+"isCorrect": false,
+"explanation": "Brand items are wants 👟."
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Needs 🏠" },
+{ "id": 2, "text": "Wants 🎮" },
+{ "id": 3, "text": "Impulse buying ⚡" },
+{ "id": 4, "text": "Comparison shopping 🔍" }
+],
+"answers": [
+{ "id": 1, "text": "Things required for living 🍞" },
+{ "id": 2, "text": "Extras that are nice to have 🎁" },
+{ "id": 3, "text": "Buying without thinking 🛑" },
+{ "id": 4, "text": "Checking options before buying 📊" }
+]
+}
+},
+{
+"id": 5,
+"fact_check": {
+"statement": "Advertisements are designed to influence buying decisions 📢.",
+"trueExplanation": "Ads try to make products look appealing 🧠.",
+"falseExplanation": "Ads are not neutral; they persuade people 💬.",
+"isCorrect": true
+}
+},
+{
+"id": 6,
+"choice_challenge": {
+"question": "What does waiting before buying help you do? ⏳",
+"options": [
+{
+"id": 1,
+"text": "Avoid impulse purchases",
+"isCorrect": true,
+"explanation": "Waiting gives time to think calmly 🧘."
+},
+{
+"id": 2,
+"text": "Spend more money",
+"isCorrect": false,
+"explanation": "Waiting often saves money 💰."
+},
+{
+"id": 3,
+"text": "Forget your needs",
+"isCorrect": false,
+"explanation": "Needs stay important 🏠."
+},
+{
+"id": 4,
+"text": "Ignore prices",
+"isCorrect": false,
+"explanation": "Prices matter when spending wisely 🧾."
+}
+]
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "You now know how to make smart spending choices by thinking before buying 🧠. Understanding needs, wants, and comparison helps you respect your money. These habits prepare you to save and plan for the future in the next module 🌟."
+}
+}
+]
+},
+{
+"id": 4,
+"module_name": "Saving & Goal Setting - Making Your Future Better",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Saving means keeping some money for the future instead of spending it all 💰. In this module, you will learn how to set clear money goals, plan how much to save, and stay patient while working toward something important to you 🎯."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "Saving works best when you save after spending whatever is left 💸.",
+"trueExplanation": "This would only work if money magically remained after spending ❌.",
+"falseExplanation": "Smart saving means saving first, then spending what is left 💡.",
+"isCorrect": false
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "Which is a good example of a savings goal? 🎯",
+"options": [
+{
+"id": 1,
+"text": "Saving for a new game in three months",
+"isCorrect": true,
+"explanation": "This goal is clear and has a time limit ⏳."
+},
+{
+"id": 2,
+"text": "Saving someday",
+"isCorrect": false,
+"explanation": "This goal is too unclear 🤔."
+},
+{
+"id": 3,
+"text": "Spending all pocket money",
+"isCorrect": false,
+"explanation": "Spending everything is not saving 💸."
+},
+{
+"id": 4,
+"text": "Buying random items",
+"isCorrect": false,
+"explanation": "Random buying does not support goals 🛑."
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Short-term goal ⏱️" },
+{ "id": 2, "text": "Long-term goal 🛣️" },
+{ "id": 3, "text": "Savings plan 📋" },
+{ "id": 4, "text": "Delayed gratification ⏳" }
+],
+"answers": [
+{ "id": 1, "text": "Goal achieved soon 🎮" },
+{ "id": 2, "text": "Goal that takes years 🎓" },
+{ "id": 3, "text": "Steps to save money 📈" },
+{ "id": 4, "text": "Waiting before spending 🧘" }
+]
+}
+},
+{
+"id": 5,
+"fact_check": {
+"statement": "Money can grow over time when saved properly 🌱.",
+"trueExplanation": "Saving in the right place can help money increase 📈.",
+"falseExplanation": "Keeping money unused forever does not help it grow 📉.",
+"isCorrect": true
+}
+},
+{
+"id": 6,
+"choice_challenge": {
+"question": "Why is patience important when saving? 🕰️",
+"options": [
+{
+"id": 1,
+"text": "Goals take time to reach",
+"isCorrect": true,
+"explanation": "Saving small amounts regularly adds up 💡."
+},
+{
+"id": 2,
+"text": "Money disappears quickly",
+"isCorrect": false,
+"explanation": "Money grows with planning 📊."
+},
+{
+"id": 3,
+"text": "Saving is boring",
+"isCorrect": false,
+"explanation": "Saving helps future happiness 🌟."
+},
+{
+"id": 4,
+"text": "Goals are unimportant",
+"isCorrect": false,
+"explanation": "Goals give direction 🎯."
+}
+]
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "You learned how saving helps you reach future goals step by step 🌈. By planning and staying patient, you can turn small amounts into something meaningful. Next, you will learn how to plan all your money using a budget 🧾."
+}
+}
+]
+},
+{
+"id": 5,
+"module_name": "Budgeting Basics - Planning Where Your Money Goes",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "A budget is a simple plan that shows where your money comes from and where it goes 🧾. In this module, you will learn how to track income, control spending, and adjust your plan when things change 🔄."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "A budget helps you control money instead of money controlling you 🧠.",
+"trueExplanation": "Planning helps you make calm and smart choices 💡.",
+"falseExplanation": "Without a budget, money decisions become confusing 📉.",
+"isCorrect": true
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "Which is part of a simple budget? 📋",
+"options": [
+{
+"id": 1,
+"text": "Income and expenses",
+"isCorrect": true,
+"explanation": "A budget tracks money in and money out 💰."
+},
+{
+"id": 2,
+"text": "Luck and guessing",
+"isCorrect": false,
+"explanation": "Budgets are based on planning 🎯."
+},
+{
+"id": 3,
+"text": "Only spending",
+"isCorrect": false,
+"explanation": "Income is also important 📥."
+},
+{
+"id": 4,
+"text": "Ignoring savings",
+"isCorrect": false,
+"explanation": "Savings must be included 💡."
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Income 📥" },
+{ "id": 2, "text": "Expense 📤" },
+{ "id": 3, "text": "Savings 💰" },
+{ "id": 4, "text": "Sharing 🤝" }
+],
+"answers": [
+{ "id": 1, "text": "Money you receive 💵" },
+{ "id": 2, "text": "Money you spend 🛒" },
+{ "id": 3, "text": "Money kept for future 📈" },
+{ "id": 4, "text": "Money given to help others ❤️" }
+]
+}
+},
+{
+"id": 5,
+"fact_check": {
+"statement": "Budgets should change when income or needs change 🔄.",
+"trueExplanation": "Flexible budgets work better in real life 🌱.",
+"falseExplanation": "Fixed budgets often fail when situations change ❌.",
+"isCorrect": true
+}
+},
+{
+"id": 6,
+"choice_challenge": {
+"question": "What should you do if expenses are higher than income? ⚠️",
+"options": [
+{
+"id": 1,
+"text": "Reduce spending or adjust the plan",
+"isCorrect": true,
+"explanation": "Adjusting keeps the budget balanced ⚖️."
+},
+{
+"id": 2,
+"text": "Ignore the problem",
+"isCorrect": false,
+"explanation": "Ignoring causes trouble later 🚫."
+},
+{
+"id": 3,
+"text": "Spend more",
+"isCorrect": false,
+"explanation": "More spending increases the gap 📉."
+},
+{
+"id": 4,
+"text": "Stop tracking",
+"isCorrect": false,
+"explanation": "Tracking helps fix problems 📊."
+}
+]
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "You now know how to plan your money using a budget 🧠. Tracking and adjusting helps you stay in control. In the final module, you will explore how money can help others and grow over time 🌍."
+}
+}
+]
+},
+{
+"id": 6,
+"module_name": "Giving & Growing - Beyond Yourself",
+"learning_units": [
+{
+"id": 1,
+"concept_block": {
+"content": "Money is not just for spending on yourself 💖. In this module, you will learn how giving helps communities and how money can grow over time through simple investing ideas 🌱."
+}
+},
+{
+"id": 2,
+"fact_check": {
+"statement": "Giving money can create positive change for others 🤝.",
+"trueExplanation": "Donations help people, animals, and causes ❤️.",
+"falseExplanation": "Keeping all money for yourself limits impact ❌.",
+"isCorrect": true
+}
+},
+{
+"id": 3,
+"choice_challenge": {
+"question": "Which is an example of giving? 🎁",
+"options": [
+{
+"id": 1,
+"text": "Donating to a charity",
+"isCorrect": true,
+"explanation": "Donations support causes you care about ❤️."
+},
+{
+"id": 2,
+"text": "Buying snacks",
+"isCorrect": false,
+"explanation": "Snacks are spending 🍿."
+},
+{
+"id": 3,
+"text": "Saving in a jar",
+"isCorrect": false,
+"explanation": "Saving is different from giving 💰."
+},
+{
+"id": 4,
+"text": "Ignoring others",
+"isCorrect": false,
+"explanation": "Helping others matters 🤝."
+}
+]
+}
+},
+{
+"id": 4,
+"pair_match": {
+"questions": [
+{ "id": 1, "text": "Giving ❤️" },
+{ "id": 2, "text": "Investing 📈" },
+{ "id": 3, "text": "Spending 🛒" },
+{ "id": 4, "text": "Saving 💰" }
+],
+"answers": [
+{ "id": 1, "text": "Helping others 🤝" },
+{ "id": 2, "text": "Money growing over time 🌱" },
+{ "id": 3, "text": "Buying goods or services 🧾" },
+{ "id": 4, "text": "Keeping money for later ⏳" }
+]
+}
+},
+{
+"id": 5,
+"fact_check": {
+"statement": "Investing means putting money into something that may grow over time 🌳.",
+"trueExplanation": "Investments aim to increase value in the future 📊.",
+"falseExplanation": "Investing is not quick spending ❌.",
+"isCorrect": true
+}
+},
+{
+"id": 6,
+"choice_challenge": {
+"question": "Why is it important to balance spend, save, give, and grow? ⚖️",
+"options": [
+{
+"id": 1,
+"text": "It creates a healthy money mindset",
+"isCorrect": true,
+"explanation": "Balance supports long-term well-being 🌈."
+},
+{
+"id": 2,
+"text": "It removes the need to plan",
+"isCorrect": false,
+"explanation": "Planning is always important 📋."
+},
+{
+"id": 3,
+"text": "It guarantees riches",
+"isCorrect": false,
+"explanation": "There are no guarantees 💭."
+},
+{
+"id": 4,
+"text": "It avoids responsibility",
+"isCorrect": false,
+"explanation": "Balance builds responsibility 🧠."
+}
+]
+}
+},
+{
+"id": 7,
+"concept_block": {
+"content": "You have learned how money can help you and others 🌍. By earning, spending wisely, saving, giving, and growing money, you can build a balanced and confident money life. These skills will guide you far beyond this course 🚀."
+}
+}
+]
+}
+]
+}
+}
+
+
+
+
+
